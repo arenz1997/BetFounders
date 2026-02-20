@@ -1,0 +1,6 @@
+@BetFounders_HostAddress = http://localhost:5121
+
+GET {{BetFounders_HostAddress}}/betfounders/
+Accept: application/json
+
+###
